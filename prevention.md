@@ -24,3 +24,5 @@ Specialised protection services help detect and filter malicious traffic before 
 ## Conclusion
 
 Using multiple security methods together can improve network protection and help organisations maintain the availability of their online services.
+
+## Additional Mitigation Notes
